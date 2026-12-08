@@ -1,5 +1,5 @@
 ---
-title: Tamcon 1985 – ohjelma
+title: Tamcon – ohjelma
 author: Tampereen Science Fiction Seura
 date: 1985-07-19
 added: 2026-12-08
@@ -93,31 +93,31 @@ Niillä, jotka eivät tule ravintolaan, on mahdollisuus nähdä Amurin koululla 
 
 ### <cite lang="en">Zardoz</cite>
 
-20th Cent.-Fox (1974).
+<span lang="en">20th Cent.-Fox</span> (1974).
 Väri, 105 min.
-Tuottaja-ohjaaja: John Boorman.
-Musiikki: David Munrow.
-Erikoistehosteet: Jerry Johnston.
-Näyttelijöitä: Sean Connery, Charlotte Rampling, Sarah Kestleman, Sally Anne Newton, John Alderton.
+Tuottaja-ohjaaja: <span lang="en">John Boorman</span>.
+Musiikki: <span lang="en">David Munrow</span>.
+Erikoistehosteet: <span lang="en">Jerry Johnston</span>.
+Näyttelijöitä: <span lang="en">Sean Connery, Charlotte Rampling, Sarah Kestleman, Sally Anne Newton, John Alderton</span>.
 
 ### <cite>Muutostiloja</cite> (<cite lang="en">Altered States</cite>)
 
-Warner-Columbia (1981).
+<span lang="en">Warner-Columbia</span> (1981).
 Väri, 103 min.
-Ohjaus: Ken Russell.
-Näyttelijöitä: William Hurt, Blair Brown, Bob Balaban.
+Ohjaus: <span lang="en">Ken Russell</span>.
+Näyttelijöitä: <span lang="en">William Hurt, Blair Brown, Bob Balaban</span>.
 
 ### <cite lang="de">Der Golem, wie er in die Welt kam</cite>
 
-(Pohjautuu itävaltalaisen kirjailijan Gustav Meyrink’in kirjaan <cite lang="de">Der Golem</cite>, 1914.)
+(Pohjautuu itävaltalaisen kirjailijan <span lang="de">Gustav Meyrink</span>’in kirjaan <cite lang="de">Der Golem</cite>, 1914.)
 
-Projektions-Aktiengesellschaft Union/Universum Film Aktiengesellschaft (1920).
+<span lang="de">Projektions-Aktiengesellschaft Union/Universum Film Aktiengesellschaft</span> (1920).
 M/V, mykkäfilmi.
 Saksankielinen teksti.
 66 min.
 
-Ohjaus: Paul Wegener & Carl Boese.
-Näyttelijöitä: Paul Wegener (golem), Albert Steinrück, Ernst Deutsch, Lyda Salmanova, Hanns Sturm, Grete Schröder, Ferdinand von Alten, Henrik Galeen, Lothar Müthel, Otto Gebühr, Max Kronert, Dora Paetzold.
+Ohjaus: <span lang="de">Paul Wegener</span> & <span lang="de">Carl Boese</span>.
+Näyttelijöitä: <span lang="de">Paul Wegener (golem), Albert Steinrück, Ernst Deutsch, Lyda Salmanova, Hanns Sturm, Grete Schröder, Ferdinand von Alten, Henrik Galeen, Lothar Müthel, Otto Gebühr, Max Kronert, Dora Paetzold</span>.
 
 <cite lang="de">Der Golem</cite> on fantasia/kauhu-klassikko.\
 Aiheesta on tehty kymmenkunta elokuvaa.
